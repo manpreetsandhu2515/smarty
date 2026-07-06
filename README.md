@@ -1,4 +1,4 @@
-# smarty
+# Smarty
 
 > An advanced RAG-powered AI assistant with a cosmic glassmorphism UI.  
 > Upload PDFs, ask questions with text or voice, get intelligent answers grounded in your documents.
